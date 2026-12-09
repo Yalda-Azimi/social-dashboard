@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+.env
+.env.local
+.env.production
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Mobile
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/pubspec.lock
+
+# Backend
+backend/dev.db
+backend/.venv/
+
+# Docker
+.dockerignore
+
+# CI/CD
+.github/workflows/
+
+# Terraform (if used)
+*.tfstate
+*.tfstate.*
+.tfplan
+node_modules/
+.neon
+
+# Local Postgres runtime (dev only)
+.pgdata/
+.pgruntime/

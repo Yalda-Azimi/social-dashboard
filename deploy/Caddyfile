@@ -1,0 +1,18 @@
+# Replace bluepro.duckdns.org with your real domain.
+# Caddy automatically obtains and renews HTTPS certificates.
+bluepro.duckdns.org {
+    encode gzip zstd
+    reverse_proxy backend:8000
+
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy no-referrer
+        -Server
+    }
+
+    log {
+        output stdout
+        format json
+    }
+}
